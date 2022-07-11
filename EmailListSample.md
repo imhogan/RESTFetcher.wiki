@@ -1,0 +1,1 @@
+This sample is a work in progress. The idea is to enable emails to be sent and track the user interactions.
